@@ -1,0 +1,190 @@
+body{
+    background-color: black;
+}
+
+h1{
+ font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:rgb(187, 5, 5);
+    text-align: center;
+    font-size: 54px;
+}
+h2{
+    font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:red;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+.blood-title{
+    position:absolute;
+    top: 158px;
+    left: 765px;
+    height: 24vh;
+    z-index: -1;
+  
+   
+}
+
+.container-cards{
+
+    display: flex;
+    justify-content:space-between;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+.card img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 768px){
+    .container-cards{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px){
+    .blood-title{
+        display: none;
+    }
+}
+
+@media (max-width: 768px){
+    #jogos{
+        display: none;
+    }
+}
+
+
+
+
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    width: 101%;
+    height: 70px;
+    background-color: bisque;
+    margin-top: -8px;
+    margin-left: -8px;
+    
+}
+
+
+#home{
+    
+    font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:red;
+    font-size: 24px;
+    padding-top: 5px;
+     padding-left: 24px;
+
+}
+#pag2{
+    font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:red;
+    font-size: 24px;
+    padding-top: 5px;
+    padding-right: 24px;
+    
+}
+#jogos{
+    font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:red;
+    font-size: 24px; 
+    padding-top: 5px;
+}
+
+#home:hover{
+   color: white;
+}
+#pag2:hover{
+   color: white;
+}
+#jogos:hover{
+   color: white;
+}
+
+.formulario{
+ 
+    font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:red;
+    margin-top: 15%;
+    color: red;
+}
+#botaoPadrao{
+    
+
+    background-color: bisque;
+    border-radius: 20px;
+    border-color: bisque;
+    padding: 10px;
+    color: red;
+    cursor: pointer;
+}
+
+#botaoPadrao:hover{
+    background-color: white;
+}
+
+.mensagemUsuario{
+     
+    font-family: "Metal Mania", system-ui;
+    font-style: normal;
+    color:red;
+    font-size: 28px;
+   
+}
+.mensagem{
+
+    width: 700px;
+    max-width: 100%;
+    height: 500px;
+    
+}
+
+footer{
+    display: flex;
+    justify-content:space-evenly;
+    width: 100%;
+    height: 200px;
+    background-color: bisque;
+    margin-top: 200px;
+
+
+    
+
+}
+#botaoFooter{
+    height: 40px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007BFF; /* Cor de fundo inicial do botão */
+    color: white; /* Cor do texto inicial do botão */
+    border: none;
+    border-radius: 5px;
+}
+
+#video{
+    width: 700px;
+    max-width: 100%;
+    height: 500px;
+    border-style: solid;
+    border-color: white;
+    margin-left: 326px;
+    margin-top: 50px;
+}
